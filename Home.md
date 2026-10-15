@@ -11,6 +11,7 @@ Please use this wiki to add related papers, articles, blogs, jupyter notebooks e
 
 #### Oct 3: "Language models are compositional generalisers”
 * Speaker: Yatharth
+* Links: [https://alexzhang13.github.io/blog/2026/harness/](https://alexzhang13.github.io/blog/2026/harness/)
 
 #### Oct 10: Attention is all you need
 * Speaker: Jagrut
