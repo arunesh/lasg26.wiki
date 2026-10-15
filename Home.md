@@ -2,8 +2,8 @@
 
 Please use this wiki to add related papers, articles, blogs, jupyter notebooks etc related to the weekly study sessions.
 
-## Presentation Chronology
+### Presentation Chronology
 
-### Paper: Attention is all you need
-Speaker: Jagrut
-Date: Oct 10, 2026
+#### Paper: Attention is all you need
+* Speaker: Jagrut
+* Date: Oct 10, 2026
