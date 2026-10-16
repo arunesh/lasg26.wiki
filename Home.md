@@ -12,6 +12,16 @@ Please use this wiki to add related papers, articles, blogs, jupyter notebooks e
 #### Oct 3: "Language models are compositional generalisers”
 * Speaker: Yatharth
 * Links: [https://alexzhang13.github.io/blog/2026/harness/](https://alexzhang13.github.io/blog/2026/harness/)
+* Related links:
+  1. https://alexzhang13.github.io/blog/2026/harness/
+  2. https://alexzhang13.github.io/blog/2026/mgh/
+  3. https://lilianweng.github.io/posts/2026-07-04-harness/
+  4. https://docs.google.com/document/d/1G61uUB0FifUnmmrPzFQojZ3KpczYKmXGpgEXDJ2l_Zg/edit?tab=t.0 (Jev's guide on coding harnesses, super interesting read)
+  5. https://arxiv.org/pdf/2609.37725 (Context Language models)
+  6. https://gist.github.com/rileyseaburg/9ef91a35862c403228ab04a4e6438a0c (Qwen 4B - RLM tuning)
+  7. https://arxiv.org/abs/2609.36585 (Transformers stop thinking too early, and tiny lora fixes it)
+  8. https://lunamos.github.io/stop-thinking-too-early/ (Code for the paper mentioned in 7)
+  9. https://github.com/deepseek-ai/deepseek-harness (Deepseek harness)
 
 #### Oct 10: Attention is all you need
 * Speaker: Jagrut
