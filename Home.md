@@ -5,9 +5,12 @@ Please use this wiki to add related papers, articles, blogs, jupyter notebooks e
 
 ### Presentation Chronology
 
-#### Sep 26: SGLang: Efficient Execution of Structured Language Model Programs
-* Speaker: Pritam
-* Links: [SGLang](https://arxiv.org/abs/2312.07104)
+
+#### Oct 10: Attention is all you need
+* Speaker: Jagrut
+* Links: [Attention paper](https://arxiv.org/abs/1706.03762)
+
+
 
 #### Oct 3: "Language models are compositional generalisers”
 * Speaker: Yatharth
@@ -23,6 +26,6 @@ Please use this wiki to add related papers, articles, blogs, jupyter notebooks e
   8. https://lunamos.github.io/stop-thinking-too-early/ (Code for the paper mentioned in 7)
   9. https://github.com/deepseek-ai/deepseek-harness (Deepseek harness)
 
-#### Oct 10: Attention is all you need
-* Speaker: Jagrut
-* Links: [Attention paper](https://arxiv.org/abs/1706.03762)
+#### Sep 26: SGLang: Efficient Execution of Structured Language Model Programs
+* Speaker: Pritam
+* Links: [SGLang](https://arxiv.org/abs/2312.07104)
