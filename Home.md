@@ -30,6 +30,13 @@ Please use this wiki to add related papers, articles, blogs, jupyter notebooks e
 * Speaker: Pritam
 * Links: [SGLang](https://arxiv.org/abs/2312.07104)
 
-#### Sep 19: "Efficient Memory Management for Large Language Model Serving with PagedAttention"
+#### Sep 19: "Efficient Memory Management for Large Language Model Serving with PagedAttention."
 * Speaker: Jagrut
 * Links [https://arxiv.org/abs/2309.06180](https://arxiv.org/abs/2309.06180)
+
+
+#### Sep 12: "Language Models can control their own attention."
+* Speaker: Arun
+* Links: [https://arxiv.org/pdf/2609.02737](https://arxiv.org/pdf/2609.02737)
+
+[https://arxiv.org/pdf/2609.02737](https://www.google.com/url?q=https://arxiv.org/pdf/2609.02737&sa=D&source=calendar&ust=1792601871560052&usg=AOvVaw1TZMv2nDrDkJE_a14xP7tT)
