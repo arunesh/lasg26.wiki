@@ -5,6 +5,9 @@ Please use this wiki to add related papers, articles, blogs, jupyter notebooks e
 
 ### Presentation Chronology
 
+#### Oct 16 (Friday): FlashAttention paper
+* Speaker: Arun
+* Links: [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](https://arxiv.org/abs/2205.14135)
 
 #### Oct 10: Attention is all you need
 * Speaker: Jagrut
