@@ -5,6 +5,10 @@ Please use this wiki to add related papers, articles, blogs, jupyter notebooks e
 
 ### Presentation Chronology
 
+### Oct 17 (Sat): InstructGPT paper
+* Speaker: Arun/Yatharth
+* Links [InstructGPT](https://arxiv.org/abs/2203.02155)
+
 #### Oct 16 (Friday): FlashAttention paper
 * Speaker: Arun
 * Links: [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](https://arxiv.org/abs/2205.14135)
