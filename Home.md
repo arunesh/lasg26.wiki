@@ -17,7 +17,10 @@ Please use this wiki to add related papers, articles, blogs, jupyter notebooks e
 
 #### Oct 3: "Language models are compositional generalisers”
 * Speaker: Yatharth
-* Links: [https://alexzhang13.github.io/blog/2026/harness/](https://alexzhang13.github.io/blog/2026/harness/)
+* Links:
+  1.  [https://alexzhang13.github.io/blog/2026/harness/](https://alexzhang13.github.io/blog/2026/harness/)
+  2. [https://compositional-harnesses-yatharth.netlify.app/](https://compositional-harnesses-yatharth.netlify.app/)
+
 * Related links:
   1. https://alexzhang13.github.io/blog/2026/harness/
   2. https://alexzhang13.github.io/blog/2026/mgh/
