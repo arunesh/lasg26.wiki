@@ -11,7 +11,7 @@ Please use this wiki to add related papers, articles, blogs, jupyter notebooks e
 
 ### Presentation Chronology
 
-### Oct 17 (Sat): InstructGPT paper
+### Oct 24 and Oct 17 (Sat): InstructGPT paper
 * Speaker: Arun/Yatharth
 * Links [InstructGPT](https://arxiv.org/abs/2203.02155)
 
