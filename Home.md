@@ -2,6 +2,8 @@
 
 Please use this wiki to add related papers, articles, blogs, jupyter notebooks etc related to the weekly study sessions.
 ### Paper/topic suggestions
+* [Consistency Is Not Validity: Self-Rewarded Moral Argumentation Makes Language Models Decisive but Pliable](https://arxiv.org/abs/2610.30349) (Google DeepMind). RL on self-judged tournaments of moral arguments: the model gets more consistent but still gives in to pushback. ([LinkedIn post](https://lnkd.in/p/gbMXfpnM))
+* [Self-Evolving Coding Agents via Harness-Policy Optimization](https://arxiv.org/abs/2610.22791) (Microsoft et al.). Alternates harness edits (proposed by the agent from its own failures) with RL on the policy; Qwen3.5-35B-A3B goes from 57.8% to 64.8% average resolve rate. ([LinkedIn post](https://lnkd.in/p/gzUYgnk7))
 
 ### Presentation Chronology
 
