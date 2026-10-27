@@ -8,6 +8,10 @@ Please use this wiki to add related papers, articles, blogs, jupyter notebooks e
   * The agent alternately rewrites its own harness and trains its policy with RL, raising coding resolve rates from 57.8% to 64.8%.
 * [Memory Tax: Dissecting the Net Value of Agent Memory](https://arxiv.org/abs/2610.34073) (He et al.) · [project page](https://hexuan21.github.io/MemoryTax/)
   * Many dedicated agent memory systems do worse than plain RAG over the raw history, because restructuring memory can drop or hide evidence.
+* [Agentic Memory Management Is the Next Frontier of Information Retrieval](https://arxiv.org/abs/2610.32464) (Qingyao Ai)
+  * Position paper arguing that managing an agent's memory is an information-retrieval problem, with a taxonomy of memory objects and a research agenda.
+* [On-Policy Self-Training: Data-Free Self-Improvement in Large Language Models](https://arxiv.org/abs/2610.32770) (Sick et al.)
+  * Given only high-level topic descriptions, a model writes its own questions and reasoning traces, then self-distills on them to improve without human data.
 
 ### Presentation Chronology
 
