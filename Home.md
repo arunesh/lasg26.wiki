@@ -2,8 +2,12 @@
 
 Please use this wiki to add related papers, articles, blogs, jupyter notebooks etc related to the weekly study sessions.
 ### Paper/topic suggestions
-* [Consistency Is Not Validity: Self-Rewarded Moral Argumentation Makes Language Models Decisive but Pliable](https://arxiv.org/abs/2610.30349) (Google DeepMind). RL on self-judged tournaments of moral arguments: the model gets more consistent but still gives in to pushback. ([LinkedIn post](https://lnkd.in/p/gbMXfpnM))
-* [Self-Evolving Coding Agents via Harness-Policy Optimization](https://arxiv.org/abs/2610.22791) (Microsoft et al.). Alternates harness edits (proposed by the agent from its own failures) with RL on the policy; Qwen3.5-35B-A3B goes from 57.8% to 64.8% average resolve rate. ([LinkedIn post](https://lnkd.in/p/gzUYgnk7))
+* [Consistency Is Not Validity: Self-Rewarded Moral Argumentation Makes Language Models Decisive but Pliable](https://arxiv.org/abs/2610.30349) (Google DeepMind) · [post](https://lnkd.in/p/gbMXfpnM)
+  * RL on self-judged moral arguments makes models more consistent, but they still cave to user pushback.
+* [Self-Evolving Coding Agents via Harness-Policy Optimization](https://arxiv.org/abs/2610.22791) (Microsoft et al.) · [post](https://lnkd.in/p/gzUYgnk7)
+  * The agent alternately rewrites its own harness and trains its policy with RL, raising coding resolve rates from 57.8% to 64.8%.
+* [Memory Tax: Dissecting the Net Value of Agent Memory](https://arxiv.org/abs/2610.34073) (He et al.) · [project page](https://hexuan21.github.io/MemoryTax/)
+  * Many dedicated agent memory systems do worse than plain RAG over the raw history, because restructuring memory can drop or hide evidence.
 
 ### Presentation Chronology
 
