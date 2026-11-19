@@ -15,6 +15,9 @@ Please use this wiki to add related papers, articles, blogs, jupyter notebooks e
 
 ### Presentation Chronology
 
+### Nov 14: X algorithm and use of decision models
+* Speaker: Yatharth
+
 ### Oct 24 and Oct 17 (Sat): InstructGPT paper
 * Speaker: Arun/Yatharth
 * Links [InstructGPT](https://arxiv.org/abs/2203.02155)
