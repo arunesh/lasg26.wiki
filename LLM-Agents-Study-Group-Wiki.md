@@ -17,7 +17,7 @@ Please use this wiki to add related papers, articles, blogs, jupyter notebooks e
 
 ### Nov 14: X algorithm and use of decision models
 * Speaker: Yatharth
-* Slides: [pdf slids](https://github.com/arunesh/lasg26/blob/main/docs/yatharth_x_algo_reco.pdf)
+* Slides: [pdf slides](https://github.com/arunesh/lasg26/blob/main/docs/yatharth_x_algo_reco.pdf)
 
 
 ### Oct 24 and Oct 17 (Sat): InstructGPT paper
