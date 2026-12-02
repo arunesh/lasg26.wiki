@@ -14,6 +14,8 @@ Please use this wiki to add related papers, articles, blogs, jupyter notebooks e
   * Given only high-level topic descriptions, a model writes its own questions and reasoning traces, then self-distills on them to improve without human data.
 * [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](https://arxiv.org/abs/2611.36706) (Meta et al.) · [post](https://lnkd.in/p/gNUSxdC9)
   * A memory-manager agent trained with SFT + GRPO diagnoses its own failures, edits its training harness and retrains, keeping changes only if memory utility improves; +8.6 points over the best baseline on multimodal long-term memory benchmarks.
+* [Letting Models Manage Their Own Context: Where We Stand](https://arxiv.org/abs/2611.34147) (NVIDIA tech report) · [post](https://lnkd.in/p/g64GCtzZ)
+  * Compares harness-driven compaction with letting the model call a context API to compact or restore its own history; GPT 6.1 nearly triples its score at a 32K budget (21% → 56% on OfficeQA Pro v2).
 
 ### Presentation Chronology
 
