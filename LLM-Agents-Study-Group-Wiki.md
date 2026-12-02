@@ -12,6 +12,8 @@ Please use this wiki to add related papers, articles, blogs, jupyter notebooks e
   * Position paper arguing that managing an agent's memory is an information-retrieval problem, with a taxonomy of memory objects and a research agenda.
 * [On-Policy Self-Training: Data-Free Self-Improvement in Large Language Models](https://arxiv.org/abs/2610.32770) (Sick et al.)
   * Given only high-level topic descriptions, a model writes its own questions and reasoning traces, then self-distills on them to improve without human data.
+* [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](https://arxiv.org/abs/2611.36706) (Meta et al.) · [post](https://lnkd.in/p/gNUSxdC9)
+  * A memory-manager agent trained with SFT + GRPO diagnoses its own failures, edits its training harness and retrains, keeping changes only if memory utility improves; +8.6 points over the best baseline on multimodal long-term memory benchmarks.
 
 ### Presentation Chronology
 
